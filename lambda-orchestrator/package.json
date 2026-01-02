@@ -1,0 +1,21 @@
+{
+  "name": "lambda-orchestrator",
+  "version": "1.0.0",
+  "description": "Serverless Lambda orchestrator for creating and confirming orders.",
+  "main": "handler.js",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build step necessary'",
+    "dev": "serverless offline start",
+    "start": "serverless offline start",
+    "deploy": "serverless deploy"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "serverless": "^3.38.0",
+    "serverless-offline": "^12.0.4"
+  }
+}
